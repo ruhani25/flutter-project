@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182215611261",
+    "project_id": "lu-campus-wallet-2a5a0",
+    "storage_bucket": "lu-campus-wallet-2a5a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182215611261:android:1f3d0e8f5289b9a87c7214",
+        "android_client_info": {
+          "package_name": "com.Lu_Campus_wallet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWJVFDTuxYDt1U3zbFDrWxVpT9_-jfIIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
